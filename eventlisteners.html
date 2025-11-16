@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="one"> click me </h1>
+    <button id="demo">Click Me</button>
+    <button id="btn2">click</button>
+    <input type="text" id="box">
+    <input type="text" id="name">
+    <p id="output"> key up</p>
+<p id="msg"></p>
+
+<script>
+document.getElementById("demo").addEventListener("click", function() {
+    document.getElementById("msg").innerHTML = "Button Clicked!";
+    document.getElementById("one").setAttribute("style","color:blue;")
+    alert("example of on click");
+
+});
+document.getElementById("btn2").addEventListener("click",(event)=>{
+    console.log(event.height);
+    console.log(event.type);
+    })
+    document.getElementById("box").addEventListener("keydown",function()
+    {
+        console.log("key pressed:"+event.key);
+    });
+</script>
+<script>
+    document.getElementById("name").addEventListener("keyup",function()
+{
+    console.log("keyup" + event.key);
+    //document.getElementById("keyup").innerHTML=event.target.value;
+    });
+</script>
+
+</body>
+</html>

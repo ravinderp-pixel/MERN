@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="addElement()">Add New Paragraph</button>
+
+<script>
+function addElement() {
+    let p = document.createElement("p");     // create <p>
+    p.innerHTML = "This paragraph was added using DOM!";
+    document.body.appendChild(p);           // add <p> to body
+}
+</script>
+
+</body>
+</html>

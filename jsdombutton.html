@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Full Stack Course Info</h2>
+
+<button onclick="showPython()">Python Full Stack</button>
+<button onclick="showJava()">Java Full Stack</button>
+
+<hr>
+
+<div id="output" style="font-size:18px;"></div>
+
+<script>
+function showPython() {
+    document.getElementById("output").innerHTML = `
+        <h3>Python Full Stack</h3>
+        <ul>
+            <li>Python Programming</li>
+            <li>Django / Flask Framework</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Database: MySQL / MongoDB</li>
+            <li>REST API Development</li>
+            <li>Deployment: AWS / Docker</li>
+        </ul>
+    `;
+}
+
+function showJava() {
+    document.getElementById("output").innerHTML = `
+        <h3>Java Full Stack</h3>
+        <ul>
+            <li>Core Java + Advanced Java</li>
+            <li>Spring / Spring Boot</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Database: MySQL / Oracle</li>
+            <li>RESTful Web Services</li>
+            <li>Maven, Hibernate, Deployment</li>
+        </ul>
+    `;
+}
+</script>
+
+</body>
+</html>

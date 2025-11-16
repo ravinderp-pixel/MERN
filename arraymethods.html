@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr=[4,5,6];
+        arr.push(8);
+        document.writeln(arr[0]);
+        document.writeln(arr[1]);
+        document.writeln(arr[2]);
+    </script>
+    <script>
+        let fruits=["banana","jam","mango"];
+        document.write(fruits.indexOf("banana"))
+        fruits.unshift("apple")
+        document.write(fruits.indexOf("apple"))
+        fruits.shift()
+        document.write(fruits)
+        
+    </script>
+    <h1> for each</h1>
+    <script>
+ let fruits1=["banana","mango","apple"]
+    fruits1.forEach(n=>document.write(n))
+    </script>
+    
+    <h1> array filtering</h1>
+   <script>
+    let num=[10,20,30,40,50]
+    let double=num.filter(n=>n>10)
+     document.write("before array filter" +"<br>"+num+"<br>")
+    document.write("after array filter"+ "<br>"+ double)
+   </script>
+     <h1> array reduce</h1>
+   <script>
+    let num=[10,20,30,40,50]
+    let sum=num.reduce((total,n)=>total+n,0)
+     document.write("before array reduce" +"<br>"+num+"<br>")
+    document.write("after array reduce"+ "<br>"+ double)
+   </script>
+</body>
+</html>
